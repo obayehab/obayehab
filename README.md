@@ -1,29 +1,21 @@
-<!-- OBAY EHAB | Creative Technologist — honest, in-progress profile -->
+<!-- OBAY EHAB | Computer Science Student & Graphic Designer -->
 
 <div align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Obay Ehab — Computer Science, Data and Design" />
   <br/><br/>
-  <a href="https://obayehab.github.io/obayehab/"><img src="https://img.shields.io/badge/ENTER_MY_3D_WORLD-1261FF?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Open interactive 3D portfolio" /></a>
   <a href="https://obayehab.com"><img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=48D9F5" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/obayehab"><img src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com/?font=DM+Mono&size=18&duration=2600&pause=900&color=48D9F5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Learning+Data+Science;Graphic+Designer;Learning+by+building%2C+one+project+at+a+time." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com/?font=DM+Mono&size=18&duration=2600&pause=900&color=48D9F5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Graphic+Designer;Creating+with+curiosity+and+intention." alt="Animated introduction" />
 </div>
 
 ---
 
 ### Hey, I'm Obay 👋
 
-I'm a **Computer Science student**, exploring **Data Science**, and working as a **Graphic Designer**.
+I'm a **Computer Science student** and **Graphic Designer**.
 
-I like moving between logic and visuals: learning how software works, understanding data, and creating designs that communicate clearly. I'm still building my foundations, so this profile shows what I've studied, tried, and used in projects — not a list of things I claim to have mastered.
-
-### Three interests, one journey
-
-| <div align="center">⌘ SOFTWARE</div> | <div align="center">◈ DATA</div> | <div align="center">✳ DESIGN</div> |
-|:---:|:---:|:---:|
-| Programming, systems, and applications | SQL, analysis, and visualization | Graphic design and visual identity |
-| Learning by building | Learning by exploring data | Learning by making |
+I enjoy combining technical curiosity with visual creativity. I'm still building my foundations, so this profile shows what I've studied, tried, and used in projects — not a list of things I claim to have mastered.
 
 ### Selected projects
 
@@ -87,21 +79,19 @@ These labels are intentional: some tools are part of my coursework, some have ap
 **Data & databases — practicing / exploring**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="MySQL, PostgreSQL and SQLite" />
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL" />
 </p>
 
 **Web, systems & developer tools — project exposure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,git,github,linux,docker,vscode&theme=dark" alt="React, Node.js, Express, FastAPI, Git, GitHub, Linux, Docker and VS Code" />
+  <img src="https://skillicons.dev/icons?i=nodejs,docker,github,linux,vscode&theme=dark" alt="Node.js, Docker, GitHub, Linux and VS Code" />
 </p>
 
 **Design — creative practice**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ps,ai,figma&theme=dark" alt="Photoshop, Illustrator and Figma" />
+  <img src="https://skillicons.dev/icons?i=ps,ai&theme=dark" alt="Photoshop and Illustrator" />
 </p>
 
 ### GitHub activity
@@ -125,6 +115,6 @@ These labels are intentional: some tools are part of my coursework, some have ap
 
 **Still learning. Still making. Still curious.**
 
-<a href="https://obayehab.github.io/obayehab/">OPEN THE INTERACTIVE 3D PORTFOLIO ↗</a>
+<a href="https://obayehab.com">VISIT MY PORTFOLIO ↗</a>
 
 </div>
