@@ -16,7 +16,6 @@
 <p>
   <a href="https://obayehab.com"><img src="https://img.shields.io/badge/PORTFOLIO-obayehab.com-101827?style=for-the-badge&logo=googlechrome&logoColor=39BDF8" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/obayehab"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:hello@obayehab.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=obayehab&style=flat-square&color=1261FF&label=PROFILE+VIEWS" alt="Profile views" />
