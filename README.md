@@ -1,7 +1,6 @@
 <!-- OBAY EHAB | Computer Science Student & Graphic Designer -->
 
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Obay Ehab — Computer Science, Data and Design" />
   <br/><br/>
   <a href="https://obayehab.com"><img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=48D9F5" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/obayehab"><img src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
