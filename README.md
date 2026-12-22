@@ -1,109 +1,60 @@
-<!-- OBAY EHAB | Computer Science Student & Graphic Designer -->
-
+<!-- Profile README for github.com/obayehab -->
 <div align="center">
-  <br/><br/>
-  <a href="https://obayehab.com"><img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=48D9F5" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/obayehab"><img src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com/?font=DM+Mono&size=18&duration=2600&pause=900&color=48D9F5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Graphic+Designer;Creating+with+curiosity+and+intention." alt="Animated introduction" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Obay Ehab — Computer Science Student and Graphic Designer" />
+  <br/>
+  <a href="https://obayehab.com"><img src="https://img.shields.io/badge/PORTFOLIO-0B1020?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/obayehab"><img src="https://img.shields.io/badge/LINKEDIN-0B1020?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+</div>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=DM+Mono&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=680&lines=Computer+Science+student;Graphic+designer+%26+visual+thinker;Learning+by+building%2C+one+project+at+a+time." alt="Animated introduction" />
 </div>
 
 ---
 
-### Hey, I'm Obay 👋
+## Hey, I'm Obay.
 
-I'm a **Computer Science student** and **Graphic Designer**.
+I'm a Computer Science student and graphic designer interested in the space between **how things work** and **how people experience them**.
 
-I enjoy combining technical curiosity with visual creativity. I'm still building my foundations, so this profile shows what I've studied, tried, and used in projects — not a list of things I claim to have mastered.
+I enjoy building practical software, understanding systems from the inside, and creating visual identities with a clear point of view. This GitHub is my working archive: projects, experiments, coursework, and things I'm learning in public.
 
-### Selected projects
+- Exploring systems programming, full-stack development, and applied machine learning.
+- On the creative side, I focus on graphic design and brand identity.
+- I value clear documentation, thoughtful details, and projects that solve real problems.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Selected work
 
-**01 / Namespace Hello Tool**
+| Project | What it is | Stack |
+|---|---|---|
+| [Pass The Plate](https://github.com/obayehab/pass-the-plate) | Recipe discovery platform that matches kitchen ingredients with recipes. | React · Express · PostgreSQL · FastAPI · scikit-learn · Docker |
+| [Namespace Hello Tool (C)](https://github.com/obayehab/namespace-hello-tool-c) | Linux process-isolation demo using clone() and UTS, PID, IPC, and NET namespaces. | C · Linux · GCC · GNU Make |
 
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111" />
+## My current toolkit
 
-A CLI project exploring Linux namespaces and process isolation.
+A snapshot of technologies I've studied, used in projects, or am actively practicing. These labels describe exposure — not a claim of mastery.
 
-[View repository ↗](https://github.com/obayehab/namespace-hello-tool)
-
-</td>
-<td width="50%" valign="top">
-
-**02 / Pass The Plate**
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-
-A university project combining a web app, backend, database, and ML service.
-
-[View repository ↗](https://github.com/obayehab/pass-the-plate)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 / RoboticsDB**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-
-A database coursework project connecting SQL Server to a Python simulator.
-
-</td>
-<td width="50%" valign="top">
-
-**04 / OpenGL Solar System**
-
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" />
-
-A computer graphics project exploring 3D rendering with C++ and OpenGL.
-
-</td>
-</tr>
-</table>
-
-### My current toolkit
-
-These labels are intentional: some tools are part of my coursework, some have appeared in projects, and others are areas I'm actively practicing.
-
-**Programming — studied / used in projects**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,go,js,html,css&theme=dark" alt="Python, C++, Go, JavaScript, HTML and CSS" />
-</p>
-
-**Data & databases — practicing / exploring**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL" />
-</p>
-
-**Web, systems & developer tools — project exposure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,docker,github,linux,vscode&theme=dark" alt="Node.js, Docker, GitHub, Linux and VS Code" />
-</p>
-
-**Design — creative practice**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ps,ai&theme=dark" alt="Photoshop and Illustrator" />
-</p>
-
-### GitHub activity
+| Area | Toolkit |
+|---|---|
+| **Programming** | C · C++ · Python · Go · JavaScript |
+| **Web development** | React · Node.js · Express · HTML · CSS |
+| **Data & databases** | PostgreSQL · MySQL · SQL · Pandas |
+| **Machine learning** | scikit-learn · FastAPI |
+| **Systems & environment** | Linux · Bash · Docker |
+| **Workflow & tools** | Git · GitHub · VS Code |
+| **Visual design** | Photoshop · Illustrator |
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=obayehab&show_icons=true&hide_border=true&bg_color=080B14&title_color=48D9F5&icon_color=FF8757&text_color=CBD5E1" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obayehab&layout=compact&hide_border=true&bg_color=080B14&title_color=48D9F5&text_color=CBD5E1" alt="Most used languages" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,go,js,react,nodejs,postgres,mysql,fastapi,docker,linux,git,github,ps,ai&theme=dark" alt="Technology icons" />
 </div>
+
+## A little activity
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=obayehab&bg_color=080B14&color=CBD5E1&line=48D9F5&point=FF8757&area=true&hide_border=true" alt="Contribution graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=obayehab&show_icons=true&hide_border=true&bg_color=0B1020&title_color=58A6FF&icon_color=FF8757&text_color=C9D1D9" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obayehab&layout=compact&hide_border=true&bg_color=0B1020&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
 </div>
-
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=obayehab&bg_color=0B1020&color=C9D1D9&line=58A6FF&point=FF8757&area=true&hide_border=true" alt="Contribution activity graph" />
+</div>
 <div align="center">
   <img src="https://raw.githubusercontent.com/obayehab/obayehab/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 </div>
@@ -112,8 +63,7 @@ These labels are intentional: some tools are part of my coursework, some have ap
 
 <div align="center">
 
-**Still learning. Still making. Still curious.**
+**Curious by default. Intentional by design. Better with every build.**
 
-<a href="https://obayehab.com">VISIT MY PORTFOLIO ↗</a>
-
+<a href="https://obayehab.com">PORTFOLIO ↗</a> · <a href="https://www.linkedin.com/in/obayehab">LINKEDIN ↗</a>
 </div>
